@@ -7,6 +7,7 @@ Popis toho, jak je v Home Assistantu postavené řízení kotle na pelety a dře
 - [kotelna-logika.md](kotelna-logika.md) – schémata a hlavní pravidla: křivky, pelety, dočasné Léto, ochrany
 - [kotelna.md](kotelna.md) – mapa dokumentace a hlavní pravidla, známé rozpory
 - [automatizace.md](automatizace.md) – přehled automatizací kolem topení po skupinách
+- [poznatky-pelety-vykon.md](poznatky-pelety-vykon.md) – proč vyšší výkon hořáku nenabíjí akumulaci (samotíž je úzké místo)
 - [schema/README.md](schema/README.md) – sedm schémat: křivky, pelety, dočasné Léto, přetopení, TUV a oběhovka, Mix 1 v noci a mráz, Aqara
 
 ## Jak to spolu funguje (zkráceně)
