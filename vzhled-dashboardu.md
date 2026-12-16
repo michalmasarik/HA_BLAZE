@@ -26,7 +26,7 @@ Přehled toho, jak jsou ve vzhledu sjednocené dashboardy domu a kotelny. Platí
 - **Spotřebiče:** nedostupné šedé přerušované, zapnutý spínač / automatika zelená, otevřené dvířka žlutá, počet chyb nad 0 červená.
 - **Bezpečnost:** zámek zamčený zelená, odemčený žlutá, zaseknutý červená; baterie pod 20 % červená, pod 40 % žlutá; senzory zapnuté žlutá, problém / kouř / voda červená.
 - **Počasí:** dlaždice aktuálních hodnot a grafy (teplota ApexCharts, vítr mini-graph), záložka Ukázka s ukázkou všech doplňků.
-- **Ostatní dashboardy** (Kamery, Solary, EcoFlow, Zařízení, UniFi, Zásuvky): dlaždice mají zatím neutrální styl card-mod, barva podle stavu zatím není dodělaná.
+- **Kamery, Solary, EcoFlow, Zařízení, UniFi, Zásuvky:** stejná pravidla jako Spotřebiče a Bezpečnost – nedostupné šedé přerušované, zapnutý spínač / světlo / automatika zelená, připojení online zelená a offline červená, problém / slabá baterie červená, baterie podle úrovně, otevřeno / pohyb / dostupný update žlutá, topení oranžová, zařízení doma zelená, ostatní neutrální.
 
 ## Grafy
 - 48 grafů historie (Grafy, Pelety, Teploty v domě, Nastavení) převedeno na ApexCharts: hodnoty v záhlaví, hladké čáry, u dlouhých období průměr po 1–2 h, obnovení po 60 s. Statistické grafy zůstaly beze změny.
