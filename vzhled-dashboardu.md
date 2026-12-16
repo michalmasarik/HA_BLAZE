@@ -35,6 +35,7 @@ Přehled toho, jak jsou ve vzhledu sjednocené dashboardy domu a kotelny. Platí
 ## Schéma kotelny
 - Schéma je první záložka. Na telefonu se dříve zobrazoval jen seznam dlaždic, nyní je vidět i obrázek Schématu (karta široká 900 px, posouvá se do stran), pod ním zůstávají dlaždice.
 - Stavový nápis „přidává“ u Mix 1 a Mix 2 zmenšen, aby nepřekrýval název okruhu. Text větru v záhlaví posunut, aby se nedotýkal textu počasí.
+- Teplota okruhů se barví podle rozdílu od cíle, cílová teplota je šedá (viz [schema-dashboard.md](schema-dashboard.md)).
 - Cílová teplota kotle se z dashboardu nemění.
 
 ## Návrat zpět
