@@ -8,6 +8,7 @@ Popis toho, jak je v Home Assistantu postavené řízení kotle na pelety a dře
 - [kotelna.md](kotelna.md) – mapa dokumentace a hlavní pravidla, známé rozpory
 - [automatizace.md](automatizace.md) – přehled automatizací kolem topení po skupinách
 - [poznatky-pelety-vykon.md](poznatky-pelety-vykon.md) – proč vyšší výkon hořáku nenabíjí akumulaci (samotíž je úzké místo)
+- [schema-dashboard.md](schema-dashboard.md) – hlavní zobrazení Schéma na dashboardu kotelny: rozložení, proudění kotel → akumulace bez čerpadla, pomocné senzory
 - [schema/README.md](schema/README.md) – sedm schémat: křivky, pelety, dočasné Léto, přetopení, TUV a oběhovka, Mix 1 v noci a mráz, Aqara
 
 ## Jak to spolu funguje (zkráceně)
